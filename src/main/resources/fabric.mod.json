@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "incursion",
+  "version": "0.1.0",
+  "name": "Incursion",
+  "environment": "client",
+  "entrypoints": { "client": ["com.galang.incursion.sim.IncursionSim"] },
+  "mixins": ["incursion-sim.mixins.json"],
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "java": ">=21", "fabric-api": "*" }
+}
